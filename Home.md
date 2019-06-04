@@ -1,5 +1,7 @@
 Welcome to the 5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark wiki!
+
 ICP1
+
 Goal:To move the file to hadoop and to append the second file to the first and to display it using hue visualization
 
 Approach:
