@@ -1,9 +1,11 @@
-ICP 3
-Problem statement:
+### **ICP 3**
 
-1.Matrix Multiplication in Map Reduce? Bonus points: 1.Breadth First Search and Depth First Search in Graph using Map Reduce?
+Goal:
 
-Features: Code:
+1.To perform a Matrix Multiplication in Map Reduce
+2.Bonus points: 1.Breadth First Search and Depth First Search in Graph using Map Reduce?
+
+Features: 
 
 Main java file: If input elements are not greater than or equal to 2 then display an error message.Creating configuration object to set dimensions as m,n,p.creating a java object as job to hold inputformat,outformat,mapper class,reducer class....
 
@@ -18,14 +20,14 @@ value:(matrix name, j, value)
 Reducer java file: In this file,The obtained key value pairs from the map phase are given as input to reduce phase and by using hashmap creating two matrices as A and B as shuffle phase and adds the sum of products that were taken as input from map phase.
 
 
-code:
+**Code:**
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/mapcode.png)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/reducecode.png)
 
 
-Input:
+**Input:**
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/ip1.png)
 
@@ -33,7 +35,7 @@ Input:
 
 
 
-Output:
+**Output:**
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/output.png)
 
