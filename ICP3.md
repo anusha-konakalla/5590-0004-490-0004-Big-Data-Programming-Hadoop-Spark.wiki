@@ -17,7 +17,25 @@ value:(matrix name, j, value)
 
 Reducer java file: In this file,The obtained key value pairs from the map phase are given as input to reduce phase and by using hashmap creating two matrices as A and B as shuffle phase and adds the sum of products that were taken as input from map phase.
 
+
+code:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/mapcode.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/reducecode.png)
+
+
+Input:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/ip1.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/ip2.png)
+
+
+
 Output:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP3/DOCUMENTATION/output.png)
 
 
 References: http://www.ehadoopinfo.com/2017/10/mr5-matrix-multiplication-using.html
