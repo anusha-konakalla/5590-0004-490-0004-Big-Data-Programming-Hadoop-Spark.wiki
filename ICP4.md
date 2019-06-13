@@ -103,3 +103,14 @@ It selects and displays the country, year and their medals in sport shooting whi
 
 **OUTPUT:**
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP4/DOCUMENTATION/OLYMPICS%20Q'S/Query5.png)
+
+Bonus:1.Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data. 
+
+2.Use where clause as condition in both Data
+
+We splitted the table by using alter command and renamed it and distributer_id as a primary key we performed the join operation on both tables following command
+
+SELECT n.distributer_id, n.distributer_name, n.year, p.vol_in, p.vol_out, p.amt_in
+FROM NEW_try n JOIN petrol p
+on(n.distributer_id = p.distributer_id);
+ 
