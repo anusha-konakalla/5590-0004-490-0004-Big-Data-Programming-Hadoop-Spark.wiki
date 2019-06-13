@@ -12,7 +12,7 @@ create table petrol (distributer_id STRING, distributer_name STRING, amt_IN STRI
 
 load data local inpath‘/home/cloudera/Desktop/petrol.txt’  into table petrol;
 
-**Query1:**In real life what is the total amount  of petrol in volume  sold by every distributor?
+****Query1:****In real life what is the total amount  of petrol in volume  sold by every distributor?
 
 SELECT distributer_name,SUM(vol_OUT)  FROM  petrol GROUP  BY distributer_name; 
 
