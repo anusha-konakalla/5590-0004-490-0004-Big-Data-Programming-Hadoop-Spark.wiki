@@ -54,6 +54,7 @@ sqoop export --connect jdbc:mysql://localhost/db1 --username root --password clo
 To check the output go to mysql terminal and check by command
 
 select *from petrol1;
+
 **OUTPUT:**
 
 To import data drom mqsql to hive, create table in mysql let it be student1 and insert values in it and import it below command
