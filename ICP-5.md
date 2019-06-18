@@ -1,6 +1,6 @@
-ICP_5
+### **ICP_5**
 
-GOAL:
+**GOAL:**
 
 1.To Use Sqoop to import and export mySQL Tables to HDFS.
 
@@ -8,7 +8,7 @@ GOAL:
 
 3.Perform three queries from databases
 
-TASK-1:
+**TASK-1:**
 
 To import data from mysql to hadoop, firstly create a database let it be db1 then we've to create table in  database db1 and insert values in it with following commands
 
@@ -25,7 +25,7 @@ hdfs dfs -ls
 
 hdfs dfs -cat student/*  ------------>displays the content in student
 
-OUTPUT:
+**OUTPUT:**
 
 To export data from hadoop to mysql, it is necessary to manually create the destination table in mysql database and to load the data from hadoop to mysql use below command
 
@@ -39,9 +39,9 @@ show tables;
 
 select * from tablename;
 
-OUTPUT:
+**OUTPUT:**
 
-TASK-2: To export data from hive to mysql, at first create table in hive and load the data into that table by commands
+**TASK-2:** To export data from hive to mysql, at first create table in hive and load the data into that table by commands
 
 create table petrol (distributer_id STRING, distributer_name STRING, amt_IN STRING, amy_OUT STRING, vol_ININT, vol_OUT INT, year INT)  row  format delimited fields terminated by "," stored as textfile; 
 
@@ -54,6 +54,7 @@ sqoop export --connect jdbc:mysql://localhost/db1 --username root --password clo
 To check the output go to mysql terminal and check by command
 
 select *from petrol1;
+**OUTPUT:**
 
 To import data drom mqsql to hive, create table in mysql let it be student1 and insert values in it and import it below command
 
@@ -65,10 +66,10 @@ show tables; -------->check for desired table which we've imported from mysql
 
 select *from tablename --------->displays the table content
 
-OUTPUT:
+**OUTPUT:**
 
 
-TASK3: We've created a sql table and imported it to hive and performed the 3 queries in hive'ql
+**TASK3:** We've created a sql table and imported it to hive and performed the 3 queries in hive'ql
 
 create table shakesphere(CONTENT VARCHAR(1000))
 
