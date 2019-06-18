@@ -8,3 +8,6 @@ GOAL:
 
 3.Perform three queries from databases
 
+TASK-1:
+
+To import data from mysql to hadoop, firstly we've to create table in mysql database 
