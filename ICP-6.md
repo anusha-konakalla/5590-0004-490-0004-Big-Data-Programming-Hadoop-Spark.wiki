@@ -21,3 +21,49 @@ solrctl instancedir --generate  $HOME/logs_config
 solrctl collection --create logNew2 -c logs_config
 
 TASK1:
+
+DISPLAYS THE WHOLE CONTENT:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-display%20all.png)
+
+QUERY1:
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-all%20price%20.png)
+
+QUERY2:Displays the content whose price range is in between 6.99-7.99 and has a foundation novels series
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/t1-q4-PRICE%20AND%20SERIES.png)
+
+QUERY3: BOOLEAN QUERY- It displays the content whose name starts with 'A'; 
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-USING%20BOOLEAN.png)
+
+QUERY4:A fuzzy search is done by means of a fuzzy matching program, which returns a list of results based on likely relevance even though search argument words and spellings may not exactly match.
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-Q5-Fuzzy%20search(bonus).png)
+
+QUERY5:This query is a pattern recognition logic where I used to find a word "Game" in the name column.
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/pattern%20recog(bonus).png)
+
+TASK2:
+
+QUERY1:A proximity search looks for terms that are within a specific distance from one another.
+
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q1-PROXIMITY.png)
+
+QUERY2: This results in films which are directed by bob kelly ; whose name is 100 girls.
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q2.png)
+
+QUERY3:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q3.png)
+
+QUERY:4 It results the content whose name is 100 Girls.
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q4.png)
+
+QUERY:5 It shows the data which are directed by zack synder
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q5.png)
