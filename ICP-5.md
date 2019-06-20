@@ -27,6 +27,15 @@ hdfs dfs -cat student/*  ------------>displays the content in student
 
 **OUTPUT:**
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/sql%20table%20emp.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/import%20to%20hdfs.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/moving%20to%20target%20directory.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/display%20result%20in%20hadoop.png)
+
+
 To export data from hadoop to mysql, it is necessary to manually create the destination table in mysql database and to load the data from hadoop to mysql use below command
 
 sqoop export --connect jdbc:mysql://localhost/db1 --username root --password cloudera--table tablename(CREATED IN SQL) --export -dir tablename(hadoop in this case it is student) 
