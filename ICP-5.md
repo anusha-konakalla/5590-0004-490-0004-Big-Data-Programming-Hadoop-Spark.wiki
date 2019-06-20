@@ -69,7 +69,11 @@ load data local inpath "/home/cloudera/Desktop/petrol.txt"  into table petrol;
 
 Then create a destination table in mysql let the table be petrol1 and use below command to export
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/table%20tempo%20in%20sql.jpeg)
+
 sqoop export --connect jdbc:mysql://localhost/db1 --username root --password cloudera --table petrol1 --export-dir/user/hive/warehouse/petrol 
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/importing%20hive-sql.jpeg)
 
 To check the output go to mysql terminal and check by command
 
@@ -77,9 +81,15 @@ select *from petrol1;
 
 **OUTPUT:**
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/hive-sql%20output.jpeg)
+
 To import data drom mqsql to hive, create table in mysql let it be student1 and insert values in it and import it below command
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/inserting%20data%20to%20sql.jpeg)
+
 sqoop import --connect jdbc:mysql://localhost/db1 --username root --password cloudera--table student1 --m1 --hive-import --create-hive-table --hive-table studenthive
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/importing%20sql%20to%20hive.jpeg)
 
 To check the output, go to hive shell and check the tables by
 
@@ -89,7 +99,7 @@ select *from tablename --------->displays the table content
 
 **OUTPUT:**
 
-
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/output%20from%20sql%20toi%20hive.jpeg)
 **TASK3:** We've created a sql table and imported it to hive and performed the 3 queries in hive'ql
 
 create table shakesphere(CONTENT VARCHAR(1000))
