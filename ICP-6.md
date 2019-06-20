@@ -26,14 +26,20 @@ DISPLAYS THE WHOLE CONTENT:
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-display%20all.png)
 
-QUERY1:
+QUERY1: RANGE QUERY
+
+field:[* TO *] matches all documents with the field
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-all%20price%20.png)
 
 QUERY2:Displays the content whose price range is in between 6.99-7.99 and has a foundation novels series
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/t1-q4-PRICE%20AND%20SERIES.png)
 
-QUERY3: BOOLEAN QUERY- It displays the content whose name starts with 'A'; 
+QUERY3: USING BOOLEAN OPERATOR- It displays the content whose name starts with 'A'; 
+
+The + symbol (also known as the "required" operator) requires that the term after the + symbol exist somewhere in a field in at least one document in order for the query to return a match.
+
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/BOOKS/T1-USING%20BOOLEAN.png)
 
@@ -56,7 +62,8 @@ QUERY2: This results in films which are directed by bob kelly ; whose name is 10
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q2.png)
 
-QUERY3:
+QUERY3: Solr’s standard query parser supports fuzzy searches based on the Damerau-Levenshtein Distance or Edit Distance algorithm. Fuzzy searches discover terms that are similar to a specified term without necessarily being an exact match. To perform a fuzzy search, use the tilde ~ symbol at the end of a single-word term. For example, to search for a term similar in spelling to "hari," use the fuzzy search as follows
+
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP6/FILMS/T2-Q3.png)
 
