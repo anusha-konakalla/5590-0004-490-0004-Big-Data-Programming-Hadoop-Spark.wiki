@@ -100,13 +100,38 @@ select *from tablename --------->displays the table content
 **OUTPUT:**
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/task2/output%20from%20sql%20toi%20hive.jpeg)
+
 **TASK3:** We've created a sql table and imported it to hive and performed the 3 queries in hive'ql
 
 create table shakesphere(CONTENT VARCHAR(1000))
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/sql%20table.png)
+
 load data local infile '/home/cloudera/Desktop/shakesphere.txt' into table shakesphere;
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/load%20data%20into%20sql.png)
 
 then import it to hive by using command
 
 sqoop import --connect jdbc:mysql://localhost/db1 --username root --password cloudera--table shakesphere --m1 --hive-import --create-hive-table --hive-table shakespherehive
 
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/import%20to%20hive%20.png)
+
+Query1: To perform a word count using hiveql
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q1-wordcount.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/wordcount%20output1.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/wordcount%20output2.png)
+
+Query2: To compute statistics
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q2-statistics.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q2-op.png)
+
+Query3: To perform pattern recognisation
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q3.PNG)
