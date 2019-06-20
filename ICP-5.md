@@ -40,6 +40,8 @@ hdfs dfs -cat student/*  ------------>displays the content in student
 
 To export data from hadoop to mysql, it is necessary to manually create the destination table in mysql database and to load the data from hadoop to mysql use below command
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/creating%20destination%20table%20in%20sql%20for%20export.png)
+
 sqoop export --connect jdbc:mysql://localhost/db1 --username root --password cloudera--table tablename(CREATED IN SQL) --export -dir tablename(hadoop in this case it is student) 
 
 To check the output, go to mysql and 
@@ -52,9 +54,16 @@ select * from tablename;
 
 **OUTPUT:**
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/export%20to%20hadoop.png)
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/sql%20table%20emp.png)
+
 **TASK-2:** To export data from hive to mysql, at first create table in hive and load the data into that table by commands
 
+
+
 create table petrol (distributer_id STRING, distributer_name STRING, amt_IN STRING, amy_OUT STRING, vol_ININT, vol_OUT INT, year INT)  row  format delimited fields terminated by "," stored as textfile; 
+
 
 load data local inpath "/home/cloudera/Desktop/petrol.txt"  into table petrol; 
 
