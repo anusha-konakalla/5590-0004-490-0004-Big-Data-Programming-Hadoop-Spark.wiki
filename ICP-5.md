@@ -126,12 +126,12 @@ Query1: To perform a word count using hiveql
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/wordcount%20output2.png)
 
-Query2: To compute statistics
+Query2: To compute statistics: The below query shows the statistics of this query that is the time taken to execute the query.
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q2-statistics.png)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q2-op.png)
 
-Query3: To perform pattern recognisation
+Query3: To perform pattern recognisation : The below query replaces the word farewel with the word king 
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-3/q3.PNG)
