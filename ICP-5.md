@@ -35,7 +35,7 @@ hdfs dfs -cat student/*  ------------>displays the content in student
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/display%20result%20in%20hadoop.png)
 
-![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/display%20result%20in%20hadoop.png)
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP5/DOCUMENTATION/TASK-1/display%20hadoop%20.png)
 
 
 To export data from hadoop to mysql, it is necessary to manually create the destination table in mysql database and to load the data from hadoop to mysql use below command
