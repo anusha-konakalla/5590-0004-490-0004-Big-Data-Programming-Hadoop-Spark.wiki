@@ -22,22 +22,28 @@ INSERT INTO ks.employee (coulm1, colum2, column3,...) VALUES (value1, value2, va
 
 now perform the required queries as follows
 
-QUERY1:
+QUERY1: Displays employee_id,first and last name, job title and hire date.
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q1.png)
 
-QUERY2:
+QUERY2:Displays data based on particular hire date
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q2.png)
 
-QUERY3:
+QUERY3:Displays firstname, lastname and salary from table 
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q3.png)
 
-QUERY4:
+QUERY4: Displays data when their department number is greater than 5
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q4.png)
-QUERY5:
+
+QUERY5: Displays data when job title matches to manager and salary greater than 5000
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q5.png)
-QUERY6:
+
+QUERY6: Displays data when job title matches to reg_emp
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q6.png)
 
 BONUS:
