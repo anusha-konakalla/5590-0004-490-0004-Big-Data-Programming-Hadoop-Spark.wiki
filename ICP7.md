@@ -18,8 +18,12 @@ now perform the required queries as follows
 
 QUERY1:
 
-QUERY1:
+QUERY12:
 
-QUERY1:
+QUERY3:
 
-QUERY1:
+QUERY4:
+
+QUERY5:
+
+QUERY6:
