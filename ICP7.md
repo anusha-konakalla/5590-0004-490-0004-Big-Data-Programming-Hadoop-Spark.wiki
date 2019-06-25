@@ -20,6 +20,10 @@ insert values into that table using following command
 
 INSERT INTO ks.employee (coulm1, colum2, column3,...) VALUES (value1, value2, value3.....)
 
+Displaying whole content
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/dispaly%20emp1%20content.png)
+
 now perform the required queries as follows
 
 QUERY1: Displays employee_id,first and last name, job title and hire date.
@@ -46,6 +50,12 @@ QUERY6: Displays data when job title matches to reg_emp
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q6.png)
 
+
+QUERY7:Displays the count of names in the table
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q7.png)
+
+
 BONUS:
 1.To write a query that displays enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N.
 
@@ -59,3 +69,19 @@ For second task created a table and loaded the given data using the command
 copy employee(column1,column2,....) from 'usr/downloads/data/employee.csv' WITH DELIMITER '|' AND HEADER=TRUE;
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/copying%20to%20employee.png)
+
+Displaying whole content in table
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/display%20whole%20content.png)
+
+QUERY1:
+ 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/q1.png)
+
+QUERY2:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/q2.png)
+
+QUERY3:
+ 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/q3.png)
