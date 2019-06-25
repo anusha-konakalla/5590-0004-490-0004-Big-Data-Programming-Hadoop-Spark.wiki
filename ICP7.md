@@ -1,4 +1,4 @@
-ICP7
+**### **ICP7****
 
 To perform set of queries on given data set in cassandra.
 
@@ -6,11 +6,17 @@ created a key space using a command
 
 create keyspace ks  with replication={'class’:'SimpleStrategy’, 'replication_factor':1};
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/creating%20keyspace.png)
+
 and created a table employee1 in that key space with command
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/creating%20employee1.png)
 
 create table employee1(column1 data type, column2 data type, column3 data type......)
 
 insert values into that table using following command
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/inserting%20to%20table.png)
 
 INSERT INTO ks.employee (coulm1, colum2, column3,...) VALUES (value1, value2, value3.....)
 
@@ -20,7 +26,7 @@ QUERY1:
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q1.png)
 
-QUERY12:
+QUERY2:
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q2.png)
 
@@ -33,3 +39,17 @@ QUERY5:
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q5.png)
 QUERY6:
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/documentation/q6.png)
+
+BONUS:
+1.To write a query that displays enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N.
+
+2.Import any data from the given data set and apply the commands given.
+
+For second task created a table and loaded the given data using the command
+
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/creating%20table%20employee.png)
+
+copy employee(column1,column2,....) from 'usr/downloads/data/employee.csv' WITH DELIMITER '|' AND HEADER=TRUE;
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/ICP7/bonus/copying%20to%20employee.png)
