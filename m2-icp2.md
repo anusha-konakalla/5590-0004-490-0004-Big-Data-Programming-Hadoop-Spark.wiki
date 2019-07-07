@@ -12,14 +12,18 @@ Merge the left half array and right half-array to get the full array sorted.(by 
 
 Considered Array: [99, 5, 16, 3, 4, 11, 8, 12]
 
-First, as per step 1 above, we divide the array into 2 parts. 
+First, we divide the array into 2 parts. 
 Left half: [99, 5, 16, 3]
 Right half: [4, 11, 8, 12]
 Then recursively sort the left and right halves. 
 
 Recursively sorted left half: [3,5,16,99]
+
 Recursively sorted right half: [4,8,11,12]
-Finally, as per step 3, we will merge these 2 halves to create the final sorted array. Final merged and sorted array: [3,4,5,8,11,12,16,99]
+
+Finally, merge these 2 halves to create the final sorted array. 
+
+Final merged and sorted array: [3,4,5,8,11,12,16,99]
 
 The left and the right halves can always be sorted recursively using the same algorithm. 
 
