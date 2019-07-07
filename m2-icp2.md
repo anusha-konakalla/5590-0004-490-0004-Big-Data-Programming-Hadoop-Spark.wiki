@@ -71,5 +71,15 @@ CODE & OUTPUT:
 
 TASK2: BREADTH FIRST SEARCH: To Implement Breadth First Search in Graph in Apache Spark
 
+BFS is a traversing algorithm where you should start traversing from a selected node (source or starting node) and traverse the graph layer wise thus exploring the neighbour nodes (nodes which are directly connected to source node). You must then move towards the next-level neighbour nodes.
+
+As the name BFS suggests, you are required to traverse the graph breadthwise as follows:
+
+First move horizontally and visit all the nodes of the current layer and Move to the next layer
+
+
+Whenever we first visit any vertex, we enqueue it. At the start, we enqueue the source vertex because that's always the first vertex we visit. To decide which vertex to visit next, we choose the vertex that has been in the queue the longest and remove it from the queue—in other words, we use the vertex that's returned from dequeue()
+
+
 OUTPUT:
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP2/BFS.png)
