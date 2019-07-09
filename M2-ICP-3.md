@@ -15,10 +15,14 @@ The entry point into all functionality in Spark is the SparkSession class. To cr
 import org.apache.spark.sql.SparkSession
 
 val spark = SparkSession
-  .builder()
-  .appName("Spark SQL basic example")
-  .config("spark.some.config.option", "some-value")
-  .getOrCreate()
+  
+            .builder()
+
+            .appName("Spark SQL basic example")
+  
+            .config("spark.some.config.option", "some-value")
+  
+            .getOrCreate()
 
 // For implicit conversions like converting RDDs to DataFrames
 
@@ -38,6 +42,12 @@ df.show()
 
 df.printSchema()
 
+df.collect.foreach(println)//prints the loaded data
+
+// Register the DataFrame as a SQL temporary view
+    
+df.createOrReplaceTempView("people")
+
 OUTPUT:
 
 SCHEMA:
@@ -49,10 +59,12 @@ LOADING DATA:
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/DOC/loading%20data.png)
 
 UNION:
+splitted the dataframe into two and performed the union operation
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/DOC/union.png)
 
 CHECKING DUPLICATES:
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/DOC/Duplicates.png)
 
 AVERAGE:
