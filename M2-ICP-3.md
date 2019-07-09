@@ -101,6 +101,8 @@ ROW-13:
 
 JOIN:
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/DOC/filter%20and%20join.png)
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP3/DOC/join.png)
 
 
