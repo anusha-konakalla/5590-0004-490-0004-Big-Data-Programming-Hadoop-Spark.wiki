@@ -4,6 +4,10 @@ TASK1: Spark Streaming using Log File Generator
 
 TASK2: Spark Streaming for TCP Socket: To Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 
+**Data Streaming** is a technique for transferring data so that it can be processed as a steady and continuous stream. Streaming technologies are becoming increasingly important with the growth of the Internet.
+
+We can use Spark Streaming to stream real-time data from various sources like Twitter, Stock Market and Geographical Systems and perform powerful analytics to help businesses. 
+
 TASK1:Spark Streaming using Log File Generator
 
 CODE:
