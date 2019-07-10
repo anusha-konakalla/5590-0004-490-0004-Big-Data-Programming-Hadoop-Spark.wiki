@@ -1,9 +1,10 @@
 M2-ICP4
+
 TASK1: Spark Streaming using Log File Generator
 
 TASK2: Spark Streaming for TCP Socket: To Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 
-TASK1:
+TASK1:Spark Streaming using Log File Generator
 
 CODE:
 
@@ -45,3 +46,5 @@ Spark Streaming only sets up the computation it will perform when it is started,
 
 ssc.start()             // Start the computation
 ssc.awaitTermination()  // Wait for the computation to terminate
+
+OUTPUT:
