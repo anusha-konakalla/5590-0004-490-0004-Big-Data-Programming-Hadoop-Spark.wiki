@@ -43,7 +43,17 @@ ssc.awaitTermination()  // Wait for the computation to terminate
 
 CODE:
 
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/t1-code.png)
+
+GENERATED LOG FILES:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/log%20files.png)
+
+
 OUTPUT:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/t1-op.png)
+
 
 TASK2: Spark Streaming for TCP Socket
 
@@ -82,4 +92,14 @@ Spark Streaming only sets up the computation it will perform when it is started,
 ssc.start()             // Start the computation
 ssc.awaitTermination()  // Wait for the computation to terminate
 
+CODE:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/T2-CODE.png)
+
+TERMINAL:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/T2-Terminal.png)
+
 OUTPUT:
+
+![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/T2-OP.png)
