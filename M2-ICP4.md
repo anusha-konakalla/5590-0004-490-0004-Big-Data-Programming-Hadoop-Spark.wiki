@@ -1,4 +1,4 @@
-M2-ICP4
+### **M2-ICP4**
 
 TASK1: Spark Streaming using Log File Generator
 
@@ -8,7 +8,7 @@ TASK2: Spark Streaming for TCP Socket: To Write a spark word count program of Sp
 
 We can use Spark Streaming to stream real-time data from various sources like Twitter, Stock Market and Geographical Systems and perform powerful analytics to help businesses. 
 
-TASK1:Spark Streaming using Log File Generator
+# **TASK1:**Spark Streaming using Log File Generator
 Generated some log files from the input text file in one class and then performed word count operation on that generated log files in another class
 
 First, we import the names of the Spark Streaming classes and some implicit conversions from StreamingContext into our environment in order to add useful methods to other classes we need (like DStream). StreamingContext is the main entry point for all streaming functionality. We create a local StreamingContext with two execution threads, and a batch interval of 5 seconds.
@@ -55,7 +55,7 @@ OUTPUT:
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/t1-op.png)
 
 
-TASK2: Spark Streaming for TCP Socket
+# **TASK2:** Spark Streaming for TCP Socket
 
 First, we import the names of the Spark Streaming classes and some implicit conversions from StreamingContext into our environment in order to add useful methods to other classes we need (like DStream). StreamingContext is the main entry point for all streaming functionality. We create a local StreamingContext with two execution threads, and a batch interval of 5 seconds.
 
