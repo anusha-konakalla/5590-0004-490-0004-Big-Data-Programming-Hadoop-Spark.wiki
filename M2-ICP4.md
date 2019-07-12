@@ -9,6 +9,37 @@ TASK2: Spark Streaming for TCP Socket: To Write a spark word count program of Sp
 We can use Spark Streaming to stream real-time data from various sources like Twitter, Stock Market and Geographical Systems and perform powerful analytics to help businesses. 
 
 TASK1:Spark Streaming using Log File Generator
+Generated some log files from the input text file in one class and then performed word count operation on that generated log files in another class
+
+First, we import the names of the Spark Streaming classes and some implicit conversions from StreamingContext into our environment in order to add useful methods to other classes we need (like DStream). StreamingContext is the main entry point for all streaming functionality. We create a local StreamingContext with two execution threads, and a batch interval of 5 seconds.
+
+import org.apache.spark._
+
+import org.apache.spark.streaming._
+
+val conf = new SparkConf().setMaster("local[2]").setAppName("log")
+
+val ssc = new StreamingContext(conf, Seconds(5))
+
+textFileStream can only monitor a folder when the files in the folder are being added or updated.
+
+val lines = ssc.textFileStream("/Users/anushakonakalla/Desktop/logs")
+
+val words = lines.flatMap(_.split(" "))
+
+flatMap is a one-to-many DStream operation that creates a new DStream by generating multiple new records from each record in the source DStream. In this case, each line will be split into multiple words and the stream of words is represented as the words DStream. Next, we want to count these words.
+
+val pairs = words.map(word => (word, 1))
+
+val wordCounts = pairs.reduceByKey(_ + _)
+
+wordCounts.print()
+
+Spark Streaming only sets up the computation it will perform when it is started, and no real processing has started yet. To start the processing after all the transformations have been setup, we finally call
+
+ssc.start()             // Start the computation
+
+ssc.awaitTermination()  // Wait for the computation to terminate
 
 CODE:
 
@@ -16,7 +47,7 @@ OUTPUT:
 
 TASK2: Spark Streaming for TCP Socket
 
-First, we import the names of the Spark Streaming classes and some implicit conversions from StreamingContext into our environment in order to add useful methods to other classes we need (like DStream). StreamingContext is the main entry point for all streaming functionality. We create a local StreamingContext with two execution threads, and a batch interval of 1 second.
+First, we import the names of the Spark Streaming classes and some implicit conversions from StreamingContext into our environment in order to add useful methods to other classes we need (like DStream). StreamingContext is the main entry point for all streaming functionality. We create a local StreamingContext with two execution threads, and a batch interval of 5 seconds.
 
 import org.apache.spark._
 
