@@ -104,6 +104,6 @@ OUTPUT:
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP4/DOC/T2-OP.png)
 
-VIDEO LINK: 
+ 
 
 [VIDEO LINK]   (https://youtu.be/smiinhpnvBk)
