@@ -1,6 +1,7 @@
 # **M2-ICP-5**
 
-## TASK:To import the dataset as a csv file and create data frames directly and to create graph out of the data frame created; Concatenate chunks into list & convert to DataFrame; Remove duplicates; Name Columns; Output DataFrame; Create vertices; Show some vertices; Show some edges; Vertex in-Degree1; Vertex out-Degree; Apply the motif findings.
+## TASK:
+To import the dataset as a csv file and create data frames directly and to create graph out of the data frame created; Concatenate chunks into list & convert to DataFrame; Remove duplicates; Name Columns; Output DataFrame; Create vertices; Show some vertices; Show some edges; Vertex in-Degree1; Vertex out-Degree; Apply the motif findings.
 
 **GraphFrames **support general graph processing, similar to Apache Spark’s GraphX library. However, GraphFrames are built on top of Spark DataFrames
 
@@ -110,7 +111,8 @@ motifs.show(50)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/DOC/motifs.png)
 
-## BONUS:Vertex degree; To find the most common destinations in the dataset from location to location;  To find the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from; To Save graphs generated to a file.
+## BONUS:
+Vertex degree; To find the most common destinations in the dataset from location to location;  To find the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from; To Save graphs generated to a file.
 
 To find the vertices:
 
