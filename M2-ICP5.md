@@ -157,6 +157,6 @@ stationGraph.edges.write.csv("/Users/anushakonakalla/Desktop/ICP/edges")
 
 
 
-[references](https://spark.apache.org/docs/latest/graphx-programming-guide.html)
+[references] (https://spark.apache.org/docs/latest/graphx-programming-guide.html)
 
-[references](https://databricks.com/blog/2016/03/03/introducing-graphframes.html)
+[references] (https://databricks.com/blog/2016/03/03/introducing-graphframes.html)
