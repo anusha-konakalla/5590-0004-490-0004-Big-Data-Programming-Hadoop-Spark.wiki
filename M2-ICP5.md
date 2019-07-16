@@ -154,3 +154,9 @@ stationGraph.vertices.write.csv("/Users/anushakonakalla/Desktop/ICP/vertices")
 stationGraph.edges.write.csv("/Users/anushakonakalla/Desktop/ICP/edges")
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP5/DOC/savedfile.png)
+
+
+
+[references](https://spark.apache.org/docs/latest/graphx-programming-guide.html)
+
+[references](https://databricks.com/blog/2016/03/03/introducing-graphframes.html)
