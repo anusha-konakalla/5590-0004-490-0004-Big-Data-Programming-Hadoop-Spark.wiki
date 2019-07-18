@@ -92,6 +92,11 @@ To Compute the number of triangles passing through each vertex, by displaying id
 
 SHORTEST PATH:
 
+
+The shortest path algorithm is useful in many applications. For example, map software can use shortest path algorithms to compute the optimal route to a destination.
+
+GraphFrames also has a built-in function on the graph object for computing shortest path.
+
 Computes shortest paths to the given set of landmark vertices, where landmarks specify by vertex ID.
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/SHORTEST%20PATH%20Q.png)
@@ -104,21 +109,31 @@ PageRank (PR) is an algorithm used by Google Search to rank websites in their se
 
 The PageRank algorithm outputs a probability distribution used to represent the likelihood that a person randomly clicking on links will arrive at any particular page. PageRank can be calculated for collections of documents of any size. It is assumed in several research papers that the distribution is evenly divided among all documents in the collection at the beginning of the computational process. The PageRank computations require several passes, called “iterations”, through the collection to adjust approximate PageRank values to more closely reflect the theoretical true value.
 
-
+PageRank until convergence to tolerance "tol".
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/PAGE%20RANK%20Q.png)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/PAGE%20RANK.png)
 
+Run PageRank personalized for vertex "a"
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/PAGERANK%20WITH%20ID.png)
 
 BFS:
+
+Breadth-first  search (BFS)  finds  the shortest  path(s)  from one vertex (or a set of vertices)  to another  vertex (or a set of vertices)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/BFS%20Q.png)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/BFS.png)
 
 LABEL PROPOGATION:
+
+Run static Label Propagation Algorithm for detecting communities in networks.
+
+Each node in the network is initially assigned to its own community. At every superstep, nodes send their community affiliation to all neighbors and update their state to the mode community affiliation of incoming messages.
+
+LPA is a standard community detection algorithm for graphs. It is inexpensive computationally, although (1) convergence is not guaranteed and (2) one can end up with trivial solutions (all nodes identify into a single community).
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/LABEL%20PROP%20Q.png)
 
