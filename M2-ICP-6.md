@@ -90,7 +90,7 @@ To Compute the number of triangles passing through each vertex, by displaying id
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/TRIANGLE%20COUNT.png)
 
-SHORTEST PATH:
+**SHORTEST PATH**:
 
 
 The shortest path algorithm is useful in many applications. For example, map software can use shortest path algorithms to compute the optimal route to a destination.
@@ -103,7 +103,7 @@ Computes shortest paths to the given set of landmark vertices, where landmarks s
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/SHORTEST%20PATH.png)
 
-PAGERANK:
+**PAGERANK:**
 
 PageRank (PR) is an algorithm used by Google Search to rank websites in their search engine results.PageRank is a way of measuring the importance of website pages.PageRank works by counting the number and quality of links to a page to determine a rough estimate of how important the website is. The underlying assumption is that more important websites are likely to receive more links from other websites.
 
@@ -119,7 +119,7 @@ Run PageRank personalized for vertex "a"
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/PAGERANK%20WITH%20ID.png)
 
-BFS:
+**BFS:**
 
 Breadth-first  search (BFS)  finds  the shortest  path(s)  from one vertex (or a set of vertices)  to another  vertex (or a set of vertices)
 
@@ -127,7 +127,7 @@ Breadth-first  search (BFS)  finds  the shortest  path(s)  from one vertex (or a
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/BFS.png)
 
-LABEL PROPOGATION:
+**LABEL PROPOGATION:**
 
 Run static Label Propagation Algorithm for detecting communities in networks.
 
@@ -139,7 +139,7 @@ LPA is a standard community detection algorithm for graphs. It is inexpensive co
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/LABEL%20PROP.png)
 
-SAVING TO FILE:
+**SAVING TO FILE:**
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/SAVING%20TO%20FILE.png)
 
