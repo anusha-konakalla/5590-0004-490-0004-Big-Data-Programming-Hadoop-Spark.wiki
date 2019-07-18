@@ -92,11 +92,19 @@ To Compute the number of triangles passing through each vertex, by displaying id
 
 SHORTEST PATH:
 
+Computes shortest paths to the given set of landmark vertices, where landmarks specify by vertex ID.
+
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/SHORTEST%20PATH%20Q.png)
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/SHORTEST%20PATH.png)
 
 PAGERANK:
+
+PageRank (PR) is an algorithm used by Google Search to rank websites in their search engine results.PageRank is a way of measuring the importance of website pages.PageRank works by counting the number and quality of links to a page to determine a rough estimate of how important the website is. The underlying assumption is that more important websites are likely to receive more links from other websites.
+
+The PageRank algorithm outputs a probability distribution used to represent the likelihood that a person randomly clicking on links will arrive at any particular page. PageRank can be calculated for collections of documents of any size. It is assumed in several research papers that the distribution is evenly divided among all documents in the collection at the beginning of the computational process. The PageRank computations require several passes, called “iterations”, through the collection to adjust approximate PageRank values to more closely reflect the theoretical true value.
+
+
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP6/DOC/PAGE%20RANK%20Q.png)
 
