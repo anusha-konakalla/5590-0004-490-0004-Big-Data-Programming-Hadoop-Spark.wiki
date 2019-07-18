@@ -1,6 +1,8 @@
-M2-ICP-6
+## M2-ICP-6
 
-TASK: To import the dataset as a csv file and create data frames and to create graph out of the data frame created and to apply Triangle Count, Find Shortest Paths w.r.t. Landmarks, Apply Page Rank algorithm on the dataset and to Save graphs generated to a file.
+**TASK:** 
+
+To import the dataset as a csv file and create data frames and to create graph out of the data frame created and to apply Triangle Count, Find Shortest Paths w.r.t. Landmarks, Apply Page Rank algorithm on the dataset and to Save graphs generated to a file.
 
 **GraphFrames **support general graph processing, similar to Apache Spark’s GraphX library. However, GraphFrames are built on top of Spark DataFrames
 
