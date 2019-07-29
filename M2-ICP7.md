@@ -71,3 +71,7 @@ Code:
 output:
 
 ![](https://github.com/konakallaANUSHA/5590-0004-490-0004-Big-Data-Programming-Hadoop-Spark/blob/master/M2-ICP7/DOC/screenshots/logistic.png)
+
+
+
+[video link] (https://youtu.be/dSVYrwgRVhc)
